@@ -12,7 +12,7 @@
 **Plataforma full stack de micro-tarefas — tipo TaskRabbit/Fiverr — com chat em tempo real,
 sistema de propostas, avaliações e integração de pagamento via Stripe.**
 
-[🌐 Demo](https://taskhub-demo.vercel.app) · [📡 API](#api) · [📧 Contato](mailto:danielamarallopescosta@gmail.com)
+[🌐 Demo](https://taskhub-lovat.vercel.app) · [📡 API](#api) · [📧 Contato](mailto:danielamarallopescosta@gmail.com)
 
 </div>
 
